@@ -1,0 +1,12 @@
+Package: libfprint-eh575-experimental
+Version: @VERSION@
+Architecture: amd64
+Maintainer: Local build <root@localhost>
+Section: admin
+Priority: optional
+Depends: fprintd (>= 1.94.5), libpam-fprintd, libglib2.0-0t64 (>= 2.84), libgusb2 (>= 0.4.9), libc6 (>= 2.41), libstdc++6 (>= 14), libgcc-s1, libopencv-core410, libopencv-imgproc410, libopencv-features2d410, libopencv-calib3d410, libopencv-video410
+Homepage: @URL@
+Description: EXPERIMENTAL EgisTec EH575 driver for fprintd (local Debian 13 build)
+ Service-scoped libfprint override for fprintd only. Does not modify PAM.
+ Not a certified biometric matcher; keep password authentication enabled.
+ Source revision: @COMMIT@

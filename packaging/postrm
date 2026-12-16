@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+case "$1" in
+    remove|purge|abort-install)
+        systemctl daemon-reload || true
+        systemctl try-restart fprintd.service || true ;;
+esac
+if [ "$1" = purge ]; then rm -rf /var/lib/eh575-libfprint; fi
