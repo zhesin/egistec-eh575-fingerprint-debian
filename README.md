@@ -8,7 +8,15 @@ for login and screen unlock. `sudo` stays password-only.
 > protection. Keep your password. Enrolled finger images are stored
 > unencrypted in `/var/lib/fprint` (root only).
 
-Tested on one laptop: Acer Swift SF314-42, Debian 13 amd64, GNOME 48.
+## Tested on
+
+| | |
+| --- | --- |
+| Laptop | Acer Swift 3 SF314-42 (AMD Ryzen 5 4500U) |
+| Reader | EgisTec EH575, `1c7a:0575`, revision 1072 |
+| System | Debian 13 (trixie) amd64, kernel 6.12, GNOME 48 on Wayland |
+
+Other laptops are untested. Run `./eh575.sh check` to see if your reader matches.
 
 ## Build
 
