@@ -20,10 +20,12 @@ Other laptops are untested. Run `./eh575.sh check` to see if your reader matches
 
 ## Build
 
-Needs `bubblewrap` 0.11+, `acl` and about 1 GB of disk space. The toolchain is
+Needs `git`, `bubblewrap` 0.11+, `acl` and about 1 GB of disk space. The toolchain is
 unpacked into `build/`; nothing is installed system-wide.
 
 ```sh
+git clone https://github.com/zhesin/egistec-eh575-fingerprint-debian.git
+cd egistec-eh575-fingerprint-debian
 ./eh575.sh check     # OS and reader revision
 ./eh575.sh deps      # download the toolchain
 ./eh575.sh build
